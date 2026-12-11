@@ -28,7 +28,8 @@
 
 - Improve MD022/MD028/MD035/MD042/MD051/MD060
 - Remove handling of inline directive syntax (frequent false positives)
-- Remove deprecated `Options.resultVersion` (breaking change)
+- Remove deprecated `Options.resultVersion
+- ` (breaking change)
 - Remove deprecated `LintResults.toString` (breaking change)
 - Remove support for end-of-life Node version 20
 - Update dependencies
